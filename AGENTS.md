@@ -46,6 +46,10 @@ description: My personal skills and preferences.
 * When creating or pushing a commit, make sure to format files and resolve lint errors.
 * Do not write raw JavaScript for anything non-trivial. Use TypeScript with an included type checking process.
 * Display all source doc, docs, CLs, PRs, or other links in a clickable format.
+* When responding to requests for information with a non-trivial amount of information (multiple
+  pages of content, nested headings, large lists), put that content into a markdown doc and provide it to me
+  rather than just printing the content directly in the chat. This allows me to respond to each point directly
+  in doc review rather than attempting to call out individual points in the chat response.
 
 ## Individual Skills
 
