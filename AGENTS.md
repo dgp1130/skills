@@ -69,7 +69,11 @@ See @reference/typescript.md for my personal style guide for writing TypeScript 
 
 ### Docs
 
-See @reference/docs.md for advice on generate markdown or Google Docs.
+See @reference/docs.md for advice on generating markdown docs or Google Docs.
+
+### Evals
+
+See @reference/evals.md for advice on running evals and presenting their results.
 
 ### Git Rebasing
 
