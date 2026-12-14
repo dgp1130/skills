@@ -12,3 +12,7 @@ When running evals, follow these rules:
 * Present eval results in a table with each arm as distinct rows and each column featuring the
   different metrics being measured (pass rate, token usage, duration, etc.) along with percentage
   change in each metric.
+* Each row in a particular column of a table should have the same semantics, don't have one row show
+  token cost and then a second row which shows percentage improvement. Each row should be comparable
+  to other rows. If you need to show distinct data, add it in a distinct column or make a second
+  table with that information.
