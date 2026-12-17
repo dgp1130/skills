@@ -9,6 +9,9 @@ Google Doc, follow these rules.
   etc.)
 * Any resource references such as file paths should be clickable links pointing to canonical
   locations.
+* Spell out acronyms the first time you use them.
+* Don't spell out very common acronyms (ex. API, HTML, RPC), we can assume the reader knows those
+  terms.
 * Docs are standalone artifacts outside the context of chat conversation, ensure the prior chat does
   not "leak" into the doc with statements like "After deciding against X, we will pursue Y", just
   say "We will pursue Y", X is a no-longer relevant detail from prior in the chat.
