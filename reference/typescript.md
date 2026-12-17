@@ -374,3 +374,22 @@ function doSomething(input?: string): string {
 Do not include any extra of superfluous code under the assumption that "X might not work" unless
 there is a specific, articulatable reason for doing so (ex. flaky networks). Assume libraries or
 built-ins work as expected unless and until there is a specific known failure case.
+
+## No Return-Only Generics
+
+Generics which only appear in the return type of a function are effectively casts and can hide that
+fact from their callers. Use concrete types, even `unknown` if necessary so the caller is forced to
+explicitly cast rather than unintentionally rely on the implicit cast.
+
+```typescript
+// BAD!
+function foo<T>(x: number): T; // T only appears in return type.
+const y: string = foo(0); // Unintentional cast.
+
+// GOOD!
+function foo(x: number): unknown; // No generic.
+const y: string = foo(0); // ERR: Requires cast.
+
+// GOOD!
+function foo<T>(x: T): T; // Generic appears outside return type as well.
+```
