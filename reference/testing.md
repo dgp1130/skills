@@ -56,3 +56,16 @@ it('should not have an domain when none is provided', () => {
   expect(company.domain).toBeUndefined();
 });
 ```
+
+## `.test` TLD
+
+Use the `.test` TLD for any mock URLs which appear in a test file to ensure we don't accidentally
+send real traffic to fake domains.
+
+```typescript
+// BAD! Might send real traffic.
+doSomething('https://example.com/');
+
+// GOOD! Real traffic won't resolve anyways.
+doSomething('https://example.test/');
+```
