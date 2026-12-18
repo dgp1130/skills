@@ -15,6 +15,9 @@ Google Doc, follow these rules.
 * Docs are standalone artifacts outside the context of chat conversation, ensure the prior chat does
   not "leak" into the doc with statements like "After deciding against X, we will pursue Y", just
   say "We will pursue Y", X is a no-longer relevant detail from prior in the chat.
+* Use Mermaid for diagrams. Do *not* use ASCII for diagrams.
+  * Keep node labels short and simple to be more legible visually.
+  * If more explanation is necessary, put it before or after the diagram, not in the nodes.
 * Keep statements focused on one level of abstraction where appropriate, avoid crossing levels of
   abstraction such as by referencing source code or symbol names unless drawing that distinction
   is the point of the statement or you're backing up your claim with a source.
